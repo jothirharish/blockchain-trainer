@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain Pro Trainer</title>
+    <meta name="description" content="A premium quiz application to train and master your blockchain exam.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container glass-panel">
+        <header class="app-header">
+            <h1>Blockchain <span class="highlight">Pro Trainer</span></h1>
+            <p class="subtitle">Master your knowledge with interactive quizzes</p>
+        </header>
+
+        <div id="loader" class="loader-container">
+            <div class="spinner"></div>
+            <p>Loading Question Bank...</p>
+        </div>
+
+        <!-- Assignment Selection View -->
+        <div id="assignment-selection" class="view hidden">
+            <h2>Select a Topic</h2>
+            <div id="assignment-list" class="assignment-grid"></div>
+            <div class="actions center">
+                <button id="btn-all-questions" class="btn btn-primary btn-glow">Practice All Questions</button>
+            </div>
+        </div>
+
+        <!-- Quiz View -->
+        <div id="quiz-view" class="view hidden">
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="quiz-stats">
+                    <span id="question-counter" class="badge">Question 1/10</span>
+                    <span id="score-display" class="badge score-badge">Score: 0</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h3 id="question-text" class="question-text"></h3>
+                <p id="multiple-choice-hint" class="hint hidden">Select all that apply</p>
+                <div id="options-container" class="options-container"></div>
+            </div>
+
+            <div id="feedback-container" class="feedback-container hidden">
+                <div id="feedback-icon" class="feedback-icon"></div>
+                <div class="feedback-content">
+                    <h4 id="feedback-title"></h4>
+                    <p id="feedback-message"></p>
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                <button id="btn-submit" class="btn btn-primary" disabled>Submit Answer</button>
+                <button id="btn-next" class="btn btn-secondary hidden">Next Question</button>
+            </div>
+        </div>
+
+        <!-- Results View -->
+        <div id="results-view" class="view hidden">
+            <div class="results-content center">
+                <h2>Quiz Completed!</h2>
+                <div class="score-circle">
+                    <span id="final-score" class="score-number">80%</span>
+                </div>
+                <p id="results-message" class="results-message"></p>
+                
+                <div class="results-actions">
+                    <button id="btn-retry" class="btn btn-primary">Retry Same Topic</button>
+                    <button id="btn-home" class="btn btn-secondary">Choose Another Topic</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

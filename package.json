@@ -1,0 +1,8 @@
+{
+  "name": "blockchain-pro-trainer",
+  "version": "1.0.0",
+  "description": "Premium Blockchain Exam Trainer",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
